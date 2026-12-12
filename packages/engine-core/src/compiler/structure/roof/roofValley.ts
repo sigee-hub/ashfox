@@ -1,4 +1,3 @@
-import type { AbuttingGableEnds } from './roofAbut';
 import type { CardinalFacing, IntVec3 } from '../../../project/structure/contract';
 import {
   formatBlockState,
@@ -7,7 +6,13 @@ import {
 } from '../../../project/structure/state';
 import { DIRS4, TURN_LEFT, TURN_RIGHT, readFacing } from '../gridQuery';
 import { withStairFacing } from '../ops/octagon';
-import type { RoofOpInput, RoofVoxelAccess, StateResolver, VoxelSetter } from './roofTypes';
+import type {
+  AbuttingGableEnds,
+  RoofOpInput,
+  RoofVoxelAccess,
+  StateResolver,
+  VoxelSetter,
+} from './roofTypes';
 import { solidBlockForStair } from '../tiles/stairSolid';
 import { isStairOrSlab } from './blockShape';
 

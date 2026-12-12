@@ -8,6 +8,7 @@ import type { StructureRoomMeta } from '../contract';
 import { emitBattlementRing, emitHipPyramid, emitSpireRoof, withStairFacing } from '../ops/octagon';
 import { emitArmoredBulkheadRoof, emitCantileverRoof, emitFlatParapetRoof } from './roofDeck';
 import type {
+  AbuttingGableEnds,
   RoofEmitResult,
   RoofOpInput,
   StateResolver,
@@ -20,12 +21,7 @@ import {
   emitUnderEaves,
   pitchStepY,
 } from './roofValley';
-import {
-  detectAbuttingGableEnds,
-  extendAbuttingGables,
-  extendDormerInward,
-  type AbuttingGableEnds,
-} from './roofAbut';
+import { detectAbuttingGableEnds, extendAbuttingGables, extendDormerInward } from './roofAbut';
 
 const fillGableSpan = (
   axis: 'x' | 'z',
